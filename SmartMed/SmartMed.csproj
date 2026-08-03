@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{45E21F07-60C2-4B3F-960D-0EB967AA18A3}</ProjectGuid>
+    <ProjectGuid>{9EFBE074-339E-4E64-AD8E-FB84297B597E}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>SmartMed</RootNamespace>
     <AssemblyName>SmartMed</AssemblyName>
@@ -33,7 +33,10 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="System" />
+    <Reference Include="System">
+      <HintPath>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
@@ -46,14 +49,313 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Form1.cs">
+    <Compile Include="Admin Panels\AdminDash.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Form1.Designer.cs">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <Compile Include="Admin Panels\AdminDash.Designer.cs">
+      <DependentUpon>AdminDash.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Panels\AdminOrderManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin Panels\AdminOrderManage.Designer.cs">
+      <DependentUpon>AdminOrderManage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Panels\AdminProductManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin Panels\AdminProductManage.Designer.cs">
+      <DependentUpon>AdminProductManage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Panels\AdminUserManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin Panels\AdminUserManage.Designer.cs">
+      <DependentUpon>AdminUserManage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Cards\CustomerMessage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Customer Cards\CustomerMessage.Designer.cs">
+      <DependentUpon>CustomerMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Cards\CustomerNotificationsPanel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Customer Cards\CustomerNotificationsPanel.Designer.cs">
+      <DependentUpon>CustomerNotificationsPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Cards\Order.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Customer Cards\Order.Designer.cs">
+      <DependentUpon>Order.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Cards\CustomerOrderEdit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Customer Cards\CustomerOrderEdit.Designer.cs">
+      <DependentUpon>CustomerOrderEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Cards\Payment.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Customer Cards\Payment.Designer.cs">
+      <DependentUpon>Payment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Cards\PrescriptionDecodeRequest.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Customer Cards\PrescriptionDecodeRequest.Designer.cs">
+      <DependentUpon>PrescriptionDecodeRequest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Cards\PrescriptionUpload.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Customer Cards\PrescriptionUpload.Designer.cs">
+      <DependentUpon>PrescriptionUpload.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Cards\Product.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Customer Cards\Product.Designer.cs">
+      <DependentUpon>Product.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Cards\ProductDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Customer Cards\ProductDetails.Designer.cs">
+      <DependentUpon>ProductDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Cards\ProductRequest.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Customer Cards\ProductRequest.Designer.cs">
+      <DependentUpon>ProductRequest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Cards\Review.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Customer Cards\Review.Designer.cs">
+      <DependentUpon>Review.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Panels\CustomerAccount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer Panels\CustomerAccount.Designer.cs">
+      <DependentUpon>CustomerAccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Panels\CustomerCart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer Panels\CustomerCart.Designer.cs">
+      <DependentUpon>CustomerCart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Panels\CustomerHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer Panels\CustomerHome.Designer.cs">
+      <DependentUpon>CustomerHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Panels\CustomerOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer Panels\CustomerOrder.Designer.cs">
+      <DependentUpon>CustomerOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Main\AdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main\AdminDashboard.Designer.cs">
+      <DependentUpon>AdminDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Cards\Notification.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin Cards\Notification.Designer.cs">
+      <DependentUpon>Notification.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Cards\NotificationsPanel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin Cards\NotificationsPanel.Designer.cs">
+      <DependentUpon>NotificationsPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OrderItemData.cs" />
+    <Compile Include="Pharmacist Cards\PharmacistMessage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pharmacist Cards\PharmacistMessage.Designer.cs">
+      <DependentUpon>PharmacistMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pharmacist Cards\PrescriptionReview.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pharmacist Cards\PrescriptionReview.Designer.cs">
+      <DependentUpon>PrescriptionReview.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pharmacist Cards\PrescriptionDecode.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pharmacist Cards\PrescriptionDecode.Designer.cs">
+      <DependentUpon>PrescriptionDecode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Cards\ProductEdit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin Cards\ProductEdit.Designer.cs">
+      <DependentUpon>ProductEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Cards\ProductAdd.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin Cards\ProductAdd.Designer.cs">
+      <DependentUpon>ProductAdd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Cards\UserAdd.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin Cards\UserAdd.Designer.cs">
+      <DependentUpon>UserAdd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Cards\OrderEdit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin Cards\OrderEdit.Designer.cs">
+      <DependentUpon>OrderEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Cards\UserEdit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin Cards\UserEdit.Designer.cs">
+      <DependentUpon>UserEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Main\HomePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main\HomePage.Designer.cs">
+      <DependentUpon>HomePage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Main\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main\Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Main\PharmacistDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main\PharmacistDashboard.Designer.cs">
+      <DependentUpon>PharmacistDashboard.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Main\Register.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main\Register.Designer.cs">
+      <DependentUpon>Register.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SessionManager.cs" />
+    <EmbeddedResource Include="Admin Panels\AdminDash.resx">
+      <DependentUpon>AdminDash.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Panels\AdminOrderManage.resx">
+      <DependentUpon>AdminOrderManage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Panels\AdminProductManage.resx">
+      <DependentUpon>AdminProductManage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Panels\AdminUserManage.resx">
+      <DependentUpon>AdminUserManage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Cards\CustomerMessage.resx">
+      <DependentUpon>CustomerMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Cards\CustomerNotificationsPanel.resx">
+      <DependentUpon>CustomerNotificationsPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Cards\Order.resx">
+      <DependentUpon>Order.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Cards\CustomerOrderEdit.resx">
+      <DependentUpon>CustomerOrderEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Cards\Payment.resx">
+      <DependentUpon>Payment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Cards\PrescriptionDecodeRequest.resx">
+      <DependentUpon>PrescriptionDecodeRequest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Cards\PrescriptionUpload.resx">
+      <DependentUpon>PrescriptionUpload.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Cards\Product.resx">
+      <DependentUpon>Product.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Cards\ProductDetails.resx">
+      <DependentUpon>ProductDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Cards\ProductRequest.resx">
+      <DependentUpon>ProductRequest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Cards\Review.resx">
+      <DependentUpon>Review.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Panels\CustomerAccount.resx">
+      <DependentUpon>CustomerAccount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Panels\CustomerCart.resx">
+      <DependentUpon>CustomerCart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Panels\CustomerHome.resx">
+      <DependentUpon>CustomerHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Panels\CustomerOrder.resx">
+      <DependentUpon>CustomerOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main\AdminDashboard.resx">
+      <DependentUpon>AdminDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Cards\Notification.resx">
+      <DependentUpon>Notification.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Cards\NotificationsPanel.resx">
+      <DependentUpon>NotificationsPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pharmacist Cards\PharmacistMessage.resx">
+      <DependentUpon>PharmacistMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pharmacist Cards\PrescriptionReview.resx">
+      <DependentUpon>PrescriptionReview.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pharmacist Cards\PrescriptionDecode.resx">
+      <DependentUpon>PrescriptionDecode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Cards\ProductEdit.resx">
+      <DependentUpon>ProductEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Cards\ProductAdd.resx">
+      <DependentUpon>ProductAdd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Cards\UserAdd.resx">
+      <DependentUpon>UserAdd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Cards\OrderEdit.resx">
+      <DependentUpon>OrderEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Cards\UserEdit.resx">
+      <DependentUpon>UserEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main\HomePage.resx">
+      <DependentUpon>HomePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main\Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main\PharmacistDashboard.resx">
+      <DependentUpon>PharmacistDashboard.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -62,7 +364,11 @@
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="Main\Register.resx">
+      <DependentUpon>Register.cs</DependentUpon>
+    </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -76,5 +382,6 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
